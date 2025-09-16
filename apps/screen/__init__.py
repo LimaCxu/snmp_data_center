@@ -1,0 +1,1 @@
+from apps.screen.views import router as screen_api

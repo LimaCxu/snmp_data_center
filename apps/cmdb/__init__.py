@@ -1,0 +1,1 @@
+from apps.cmdb.views import router as cmdb_api

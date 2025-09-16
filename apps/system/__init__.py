@@ -1,0 +1,1 @@
+from apps.system.views import router as system_api
